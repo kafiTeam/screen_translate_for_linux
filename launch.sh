@@ -1,6 +1,10 @@
-#!bin/bash
+#!/bin/bash
 
-cd "$PWD"
+Way="$(dirname "$(realpath "${BASH_SOURCE[0]}")")"
+
+cd "$Way"
+
+source "venv/bin/activate"
 
 N=$(( $(cat counter.txt) +1))
 
