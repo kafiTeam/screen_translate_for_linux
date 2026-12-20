@@ -10,6 +10,8 @@ N=$(( $(cat counter.txt) +1))
 
 echo "$N"> counter.txt
 
-spectacle -b -n -r -o "$PWD/media/$N.png"
+Path="/$PWD/media/$N.png"
+
+spectacle -b -n -r -o "$Path"
 
 python interface.py
